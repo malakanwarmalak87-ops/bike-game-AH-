@@ -1,0 +1,6 @@
+{
+  "name": "Bike High",
+  "description": "High-altitude stunt bike hill-climb game with spring suspension physics, sky ramps, flips, and alpine elevation biomes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
